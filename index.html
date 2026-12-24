@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malayalam Reel Caption Tool</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0f172a;color:#fff;margin:0;padding:24px}
+.card{max-width:760px;margin:auto;background:#111827;border:1px solid #334155;border-radius:20px;padding:24px}
+input,select,button,textarea{width:100%;box-sizing:border-box;margin:10px 0;padding:14px;border-radius:12px;border:1px solid #475569;font-size:16px}
+button{background:#f59e0b;color:#111827;font-weight:bold;cursor:pointer}
+textarea{min-height:220px;background:#020617;color:#e5e7eb}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>Malayalam Reel Caption Tool</h1>
+<p>Free open-source tool for Kerala creators and small businesses to generate reel hooks, captions and hashtags.</p>
+<input id="topic" placeholder="Topic, example: jewellery offer, school admission, website service">
+<select id="tone"><option>Emotional</option><option>Funny</option><option>Premium</option><option>Offer</option></select>
+<button onclick="generate()">Generate Caption</button>
+<textarea id="out" placeholder="Your caption will appear here"></textarea>
+<button onclick="navigator.clipboard.writeText(document.getElementById('out').value)">Copy Caption</button>
+</div>
+<script>
+function generate(){
+ const topic=document.getElementById('topic').value||'your business';
+ const tone=document.getElementById('tone').value;
+ const hooks={
+  Emotional:`ഇത് വെറും ${topic} അല്ല... ഇത് ഒരു വിശ്വാസമാണ് ❤️`,
+  Funny:`${topic} കണ്ടിട്ട് ചിരിക്കാതിരിക്കാൻ പറ്റില്ല 😄`,
+  Premium:`${topic} — quality kandale manassilaavum ✨`,
+  Offer:`${topic} offer miss cheyyaruthu! Innuthanne enquiry cheyyu 🔥`
+ };
+ document.getElementById('out').value=`${hooks[tone]}\n\nKerala families-inu vendi simple, useful, trusted service.\nDetails ariyaan WhatsApp cheyyu / DM cheyyu.\n\n#Kerala #MalayalamReels #SmallBusinessKerala #Calicut #Malappuram #ReelsKerala`;
+}
+</script>
+</body>
+</html>
