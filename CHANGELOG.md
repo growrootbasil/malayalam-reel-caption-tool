@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+- Added all 14 Kerala districts to the district selector.
+- Added accessible labels, keyboard focus styles and live-region caption output.
+
 ## 1.1.0
 - Added business-focused caption direction for jewellery, school, travel, restaurant and website services.
 - Improved README with use cases and roadmap.

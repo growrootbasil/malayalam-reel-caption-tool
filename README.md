@@ -7,9 +7,10 @@ Live demo: https://growrootbasil.github.io/malayalam-reel-caption-tool/
 ## Features
 - Categories: jewellery, school, travel, restaurant, website service, general business
 - Tones: emotional, funny, premium, offer
-- District hashtags: Kerala, Calicut, Malappuram, Kochi, Thrissur, Kannur
+- District hashtags: all 14 Kerala districts (Thiruvananthapuram to Kasaragod, incl. Calicut/Kozhikode area as Calicut)
 - CTA choices: WhatsApp, DM, comment, call
 - Malayalam + Manglish output with copy button
+- Accessible form labels, visible keyboard focus and live caption output
 - Static website, no backend or signup needed
 
 ## Who is it for?
@@ -21,7 +22,6 @@ Open `index.html` in any browser.
 ## Roadmap
 - More Malayalam templates
 - Business-wise caption packs
-- Hashtag sets for all Kerala districts
 - Save favourite captions
 
 ## Contributing
