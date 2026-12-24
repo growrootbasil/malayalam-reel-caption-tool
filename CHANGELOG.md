@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.0
+- Added clothing, salon and real estate category packs with Kerala hashtags.
+
 ## 1.2.0
 - Added all 14 Kerala districts to the district selector.
 - Added accessible labels, keyboard focus styles and live-region caption output.
