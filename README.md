@@ -12,6 +12,7 @@ Live demo: https://growrootbasil.github.io/malayalam-reel-caption-tool/
 - Malayalam + Manglish output with copy button
 - Accessible form labels, visible keyboard focus and live caption output
 - Static website, no backend or signup needed
+-  Ready-to-edit examples: see [EXAMPLES.md](EXAMPLES.md)
 
 ## Who is it for?
 Kerala creators, jewellery shops, schools, travel agencies, restaurants, local brands and marketing teams who need a fast caption starting point.
