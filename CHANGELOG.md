@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.0 - 2026-12-25
+- Added EXAMPLES.md with ready-to-edit per-category Malayalam/Manglish caption examples.
+- Linked EXAMPLES.md from the README Features list.
+
 ## 1.3.0
 - Added clothing, salon and real estate category packs with Kerala hashtags.
 
