@@ -1,0 +1,49 @@
+# Caption Examples
+
+Ready-to-edit Malayalam/Manglish reel caption starting points. Replace the bracketed parts with your real business details — do not post prices, dates or offers you have not verified.
+
+## Jewellery
+- Hook: Umma-kku vendi oru cheriya surprise
+- Caption: [Shop name]-il puthiya collection ethi. Ningalude priyappettavarkku vendi oru nalla gift nokkuvanel, ithu onnu kandu nokku.
+- CTA: Details-inu WhatsApp cheyyu
+
+## School
+- Hook: Admission-inu munpe ithu kaanu
+- Caption: [School name]-ile padanavum care-um engane aanennu ariyanel, ee reel full kaanu.
+- CTA: Admission details-inu DM cheyyu
+
+## Travel
+- Hook: Yathra plan cheyyumbol ee thettu cheyyaruthu
+- Caption: [Destination] trip plan cheyyunnavarkku vendi simple aaya chila tips.
+- CTA: Package details-inu WhatsApp cheyyu
+
+## Restaurant
+- Hook: Oru pravashyam kazhichal pinne marakkilla
+- Caption: [Dish name] ippo [restaurant name]-il. Taste ariyaan innu thanne varu.
+- CTA: Order cheyyan call cheyyu
+
+## Clothing
+- Hook: Ee season-ile ettavum nalla look
+- Caption: Puthiya collection [shop name]-il ethi. Size-um colour-um ariyaan message ayachu.
+- CTA: Stock theerum munpe DM cheyyu
+
+## Salon
+- Hook: Look maattan oru cheriya change mathi
+- Caption: [Service name] cheythappol kittiya change kanduvo? Appointment-inu vilikku.
+- CTA: Booking-inu call cheyyu
+
+## Real Estate
+- Hook: Veedu vaangumbol aadyam ithu nokku
+- Caption: [Place]-il ulla ee property-ude details full aayi ee reel-il undu.
+- CTA: Site visit-inu WhatsApp cheyyu
+
+## General Business
+- Hook: Offer alla, oru santhosham aanu
+- Caption: [Business name]-il ninnum ningalkku vendi oru cheriya santhosham.
+- CTA: Kooduthal ariyaan comment cheyyu
+
+## How to use
+1. Pick the hook closest to your video.
+2. Replace every bracketed part with your real details.
+3. Add your district hashtag, for example #Kozhikode, #Malappuram or #Kochi.
+4. Read it aloud once — if it does not sound like how you speak, simplify it.
