@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.0 - 2026-12-26
+- Added fitness / gym, bakery / cafe and electronics / mobile shop category packs with per-tone hooks and Kerala hashtags.
+- Added ready-to-edit examples for the new categories in EXAMPLES.md and listed them in the README.
+
 ## 1.4.0 - 2026-12-25
 - Added EXAMPLES.md with ready-to-edit per-category Malayalam/Manglish caption examples.
 - Linked EXAMPLES.md from the README Features list.
