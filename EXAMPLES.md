@@ -37,6 +37,21 @@ Ready-to-edit Malayalam/Manglish reel caption starting points. Replace the brack
 - Caption: [Place]-il ulla ee property-ude details full aayi ee reel-il undu.
 - CTA: Site visit-inu WhatsApp cheyyu
 
+## Fitness / Gym
+- Hook: Body mathram alla, confidence-um build cheyyam
+- Caption: [Gym name]-il innu thudangam. Ningalude goal [goal] aanenkil, namukku koode work cheyyam.
+- CTA: Membership details-inu WhatsApp cheyyu
+
+## Bakery / Cafe
+- Hook: Oru bite, veetile orma pole
+- Caption: [Item name] innu [bakery name]-il fresh aayi ready. Taste ariyaan varu.
+- CTA: Order cheyyan call cheyyu
+
+## Electronics / Mobile Shop
+- Hook: Veetukarodu aduthu nilkkan, nalla phone venam
+- Caption: [Phone model] ippo [shop name]-il. Features-um price-um ariyaan message ayachu.
+- CTA: Details-inu WhatsApp cheyyu
+
 ## General Business
 - Hook: Offer alla, oru santhosham aanu
 - Caption: [Business name]-il ninnum ningalkku vendi oru cheriya santhosham.
