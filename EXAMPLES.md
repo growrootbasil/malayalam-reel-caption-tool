@@ -52,6 +52,21 @@ Ready-to-edit Malayalam/Manglish reel caption starting points. Replace the brack
 - Caption: [Phone model] ippo [shop name]-il. Features-um price-um ariyaan message ayachu.
 - CTA: Details-inu WhatsApp cheyyu
 
+## Wedding photography / bridal
+- Hook: Aa oru nimisham, jeevithakaalam muzhuvan orkkan
+- Caption: [Couple name]-ude special day [studio name] frame cheythu. Ningalude date-um book cheyyam.
+- CTA: Date ariyaan WhatsApp cheyyu
+
+## Tuition / coaching centre
+- Hook: Ningalude kuttiyude vijayamaanu njangalude santhosham
+- Caption: [Class / subject] puthiya batch [centre name]-il thudangunnu. Seats limited aanu.
+- CTA: Admission details-inu DM cheyyu
+
+## Homestay / resort
+- Hook: Veedu pole snehavum samaadhaanavum niranja thaamasam
+- Caption: [Place]-il oru cheriya break venamenkil, [homestay name]-ilekku varu. Rooms-um food-um ready.
+- CTA: Booking-inu call cheyyu
+
 ## General Business
 - Hook: Offer alla, oru santhosham aanu
 - Caption: [Business name]-il ninnum ningalkku vendi oru cheriya santhosham.
