@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.0 - 2026-12-27
+- Added wedding photography / bridal, tuition / coaching centre and homestay / resort category packs with per-tone hooks and Kerala hashtags.
+- Added ready-to-edit examples for the new categories in EXAMPLES.md and listed them in the README.
+
 ## 1.5.0 - 2026-12-26
 - Added fitness / gym, bakery / cafe and electronics / mobile shop category packs with per-tone hooks and Kerala hashtags.
 - Added ready-to-edit examples for the new categories in EXAMPLES.md and listed them in the README.
