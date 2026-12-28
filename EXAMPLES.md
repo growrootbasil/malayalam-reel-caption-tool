@@ -67,6 +67,21 @@ Ready-to-edit Malayalam/Manglish reel caption starting points. Replace the brack
 - Caption: [Place]-il oru cheriya break venamenkil, [homestay name]-ilekku varu. Rooms-um food-um ready.
 - CTA: Booking-inu call cheyyu
 
+## Furniture / home decor
+- Hook: Veedu oru veed aakunnath furniture alla, ormma-kal aanu — [sofa collection]
+- Caption: [Shop name]-il puthiya furniture collection ready aanu. Veetinu cherunna piece kandethaan varu.
+- CTA: Details-inu WhatsApp cheyyu
+
+## Clinic / dental care
+- Hook: Aarogyam aanu ettavum valiya sampath — [dental checkup]
+- Caption: [Clinic name]-il checkup-inu varumbol, karyangal simple aayi paranjutharam.
+- CTA: Appointment-inu call cheyyu
+
+## Car accessories / detailing
+- Hook: Car kazhuki kazhinjappo puthiya car pole — [detailing package]
+- Caption: [Shop name]-il car-inu oru fresh look kodukkaam. Ningalude car-inu cherunna package ariyaan message ayachu.
+- CTA: Details-inu WhatsApp cheyyu
+
 ## General Business
 - Hook: Offer alla, oru santhosham aanu
 - Caption: [Business name]-il ninnum ningalkku vendi oru cheriya santhosham.
