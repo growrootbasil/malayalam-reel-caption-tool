@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.0 - 2026-12-29
+- Added hardware / building materials, optical / eyewear and pet shop / pet care category packs with per-tone hooks and Kerala hashtags.
+- Added ready-to-edit examples for the new categories in EXAMPLES.md and listed them in the README.
+
 ## 1.7.0 - 2026-12-28
 - Added furniture / home decor, clinic / dental care and car accessories / detailing category packs with per-tone hooks and Kerala hashtags.
 - Added ready-to-edit examples for the new categories in EXAMPLES.md and listed them in the README.
