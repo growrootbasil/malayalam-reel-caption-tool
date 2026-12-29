@@ -82,6 +82,21 @@ Ready-to-edit Malayalam/Manglish reel caption starting points. Replace the brack
 - Caption: [Shop name]-il car-inu oru fresh look kodukkaam. Ningalude car-inu cherunna package ariyaan message ayachu.
 - CTA: Details-inu WhatsApp cheyyu
 
+## Hardware / building materials
+- Hook: Swapna veedinu strong foundation, nalla materials-il ninnum thudangunnu — [building material]
+- Caption: [Shop name]-il veedu panikku vendi materials ready aanu. Ningalde list ayachu tharu, details paranjutharam.
+- CTA: Details-inu WhatsApp cheyyu
+
+## Optical / eyewear
+- Hook: Clear aayi kaanunnathu, lokathe clear aayi anubhavikkunnathu pole aanu — [frame style]
+- Caption: [Shop name]-il puthiya frames ethi. Ningalde mukhathinu cherunnathu kandethaan varu.
+- CTA: Details-inu WhatsApp cheyyu
+
+## Pet shop / pet care
+- Hook: Avar pet alla, veetile oru member aanu — [pet food / accessory]
+- Caption: [Shop name]-il ningalde pet-inu vendi food-um accessories-um ready aanu. Avarkku cherunnathu ariyaan message ayachu.
+- CTA: Details-inu WhatsApp cheyyu
+
 ## General Business
 - Hook: Offer alla, oru santhosham aanu
 - Caption: [Business name]-il ninnum ningalkku vendi oru cheriya santhosham.
