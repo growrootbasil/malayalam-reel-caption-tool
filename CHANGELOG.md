@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.0 - 2026-12-30
+- Generate now returns 3 caption options in one click (selected tone, emotional and offer hooks).
+- Added optional business name sign-off, save-favourite captions (localStorage), copy confirmation, WhatsApp share and character count.
+- Hashtag fallback so a new category can never print "undefined" tags again.
+
 ## 1.8.0 - 2026-12-29
 - Added hardware / building materials, optical / eyewear and pet shop / pet care category packs with per-tone hooks and Kerala hashtags.
 - Added ready-to-edit examples for the new categories in EXAMPLES.md and listed them in the README.
