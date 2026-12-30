@@ -13,6 +13,10 @@ Live demo: https://growrootbasil.github.io/malayalam-reel-caption-tool/
 - Accessible form labels, visible keyboard focus and live caption output
 - Static website, no backend or signup needed
 -  Ready-to-edit examples: see [EXAMPLES.md](EXAMPLES.md)
+- 3 caption options per generate (selected tone + emotional + offer hooks)
+- Optional business name in the caption sign-off
+- Save favourite captions in the browser (localStorage, no signup)
+- Copy with confirmation, WhatsApp share, and character count
 
 ## Who is it for?
 Kerala creators, jewellery shops, schools, travel agencies, restaurants, local brands and marketing teams who need a fast caption starting point.
@@ -23,7 +27,6 @@ Open `index.html` in any browser.
 ## Roadmap
 - More Malayalam templates
 - Business-wise caption packs
-- Save favourite captions
 
 ## Contributing
 Issues and pull requests are welcome. Please keep captions natural, local and useful for Kerala small businesses.
