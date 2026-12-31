@@ -5,7 +5,7 @@ Free open-source Malayalam/Manglish Instagram Reel hook, caption and hashtag gen
 Live demo: https://growrootbasil.github.io/malayalam-reel-caption-tool/
 
 ## Features
-- Categories: jewellery, school, travel, restaurant, website service, clothing, salon, real estate, fitness / gym, bakery / cafe, electronics / mobile shop, wedding photography / bridal, tuition / coaching centre, homestay / resort, furniture / home decor, clinic / dental care, car accessories / detailing, hardware / building materials, optical / eyewear, pet shop / pet care, general business
+- Categories: jewellery, school, travel, restaurant, website service, clothing, salon, real estate, fitness / gym, bakery / cafe, electronics / mobile shop, wedding photography / bridal, tuition / coaching centre, homestay / resort, furniture / home decor, clinic / dental care, car accessories / detailing, hardware / building materials, optical / eyewear, pet shop / pet care, catering / event services, driving school, pharmacy / medical shop, general business
 - Tones: emotional, funny, premium, offer
 - District hashtags: all 14 Kerala districts (Thiruvananthapuram to Kasaragod, incl. Calicut/Kozhikode area as Calicut)
 - CTA choices: WhatsApp, DM, comment, call
