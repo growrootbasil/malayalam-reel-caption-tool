@@ -107,3 +107,18 @@ Ready-to-edit Malayalam/Manglish reel caption starting points. Replace the brack
 2. Replace every bracketed part with your real details.
 3. Add your district hashtag, for example #Kozhikode, #Malappuram or #Kochi.
 4. Read it aloud once — if it does not sound like how you speak, simplify it.
+
+## Catering / event services
+- Hook: Sadya kazhinjalum, aa swaad manassil nilkkum
+- Caption: [Event type]-inu [catering name]-ude special menu ready. Taste-um service-um ariyaan vilikku.
+- CTA: Date book cheyyan WhatsApp cheyyu
+
+## Driving school
+- Hook: Aadyam steering pidikkumbol ulla pedi, pinne confidence aakum
+- Caption: [Driving school name]-il licence edukkaan padikkaam. Batch details ariyaan message ayachu.
+- CTA: Admission-inu call cheyyu
+
+## Pharmacy / medical shop
+- Hook: Aarogyam thirichu kittunnathaanu ettavum valiya santhosham
+- Caption: [Pharmacy name]-il ningalkku vendi medicines-um health essentials-um ready.
+- CTA: Details-inu WhatsApp cheyyu
