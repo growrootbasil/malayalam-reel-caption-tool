@@ -122,3 +122,18 @@ Ready-to-edit Malayalam/Manglish reel caption starting points. Replace the brack
 - Hook: Aarogyam thirichu kittunnathaanu ettavum valiya santhosham
 - Caption: [Pharmacy name]-il ningalkku vendi medicines-um health essentials-um ready.
 - CTA: Details-inu WhatsApp cheyyu
+
+## Supermarket / grocery store
+- Hook: Veetile aavashyangal ellam oridathu, vishwasathode
+- Caption: [Store name]-il innathe fresh stock ethi. Daily aavashyangalkku vendi ellaam ivide undu.
+- CTA: Offers ariyaan WhatsApp cheyyu
+
+## Tailoring / boutique stitching
+- Hook: Ningalkku cherunna fitting, ningalude confidence kootum
+- Caption: [Boutique name]-il ningalude design perfect fitting-il stitch cheyyam. Order cheyyan varu.
+- CTA: Booking-inu DM cheyyu
+
+## Mobile repair / service centre
+- Hook: Phone poyalum, ormmakal pokaruthu
+- Caption: [Service centre name]-il screen, battery, software ellaam expert aayi repair cheyyum.
+- CTA: Details-inu call cheyyu
