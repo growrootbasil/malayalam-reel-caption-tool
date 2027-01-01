@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.11.0 - 2027-01-01
+- Added supermarket / grocery store, tailoring / boutique stitching and mobile repair / service centre category packs with per-tone hooks and Kerala hashtags.
+- Added ready-to-edit examples for the new categories in EXAMPLES.md and listed them in the README.
+
 ## 1.10.0 - 2026-12-31
 - Added catering / event services, driving school and pharmacy / medical shop category packs with per-tone hooks and Kerala hashtags.
 - Added ready-to-edit examples for the new categories in EXAMPLES.md and listed them in the README.
